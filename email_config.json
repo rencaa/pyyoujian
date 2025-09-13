@@ -1,0 +1,23 @@
+{
+  "email_servers": [
+    {
+      "name": "moshanghuakai企业邮箱",
+      "host": "imap.qq.com",
+      "username": "",
+      "password": "",
+      "protocol": "IMAP",
+      "port": 993,
+      "use_ssl": true,
+      "check_interval": 5,
+      "max_emails": 1,
+      "folders": ["INBOX"]
+    }
+  ],
+  "settings": {
+    "auto_reconnect": true,
+    "show_attachments": true,
+    "show_full_body": false,
+    "alert_new_only": true,
+    "sound_notification": false
+  }
+}
